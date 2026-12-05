@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Digital CV – Siti Safriani</title>
+  <meta name="description" content="Personal interactive website dan portofolio digital Siti Safriani">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Sora:wght@600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== NAVBAR (Fitur: scroll-spy, menu mobile, tombol tema) ===== -->
+  <header class="nav" id="nav">
+    <a href="#home" class="logo">Safria<span>.cv</span></a>
+    <nav>
+      <ul id="menu" class="menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#contact">Contact Me</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <button id="themeBtn" class="icon-btn" aria-label="Ganti mode terang/gelap">🌙</button>
+      <button id="burger" class="icon-btn burger" aria-label="Buka menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== 1. HOME ===== -->
+    <section id="home" class="hero">
+      <div class="hero-text">
+        <p class="hello">Halo, saya</p>
+        <h1>Siti Safriani</h1>
+        <p class="role">Saya seorang <span id="typed"></span><span class="cursor">|</span></p>
+        <p class="lead">Mahasiswa Teknologi Informasi yang senang membangun website, merancang database, dan mengubah ide menjadi tampilan yang rapi dan mudah dipakai.</p>
+        <pre class="code-card" aria-label="Ringkasan profil"><code><span class="k">const</span> safria = {
+  jurusan: <span class="s">"Teknologi Informasi"</span>,
+  kampus: <span class="s">"Universitas Teuku Umar"</span>,
+  stack: [<span class="s">"HTML"</span>, <span class="s">"CSS"</span>, <span class="s">"PHP"</span>, <span class="s">"MySQL"</span>],
+  suka: [<span class="s">"web"</span>, <span class="s">"desain"</span>, <span class="s">"novel"</span>]
+};</code></pre>
+        <div class="btns">
+          <a href="#portfolio" class="btn primary">Lihat portofolio</a>
+          <a href="#contact" class="btn ghost">Hubungi saya</a>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <img src="assets/foto.jpg" alt="Foto Siti Safriani"
+             onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 200 200%22><rect width=%22200%22 height=%22200%22 fill=%22%232548D9%22/><text x=%22100%22 y=%22122%22 font-size=%2272%22 text-anchor=%22middle%22 fill=%22white%22 font-family=%22sans-serif%22>SS</text></svg>'">
+      </div>
+    </section>
+
+    <!-- ===== 2. ABOUT ME ===== -->
+    <section id="about" class="section">
+      <h2>About Me</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <img class="about-photo" src="assets/foto.jpg" alt="Siti Safriani">
+          <p>Halo, saya Siti Safriani, biasa dipanggil Safria. Saya mahasiswa Teknologi Informasi Universitas Teuku Umar angkatan 2023 yang berasal dari Aceh Selatan. Saya senang membangun website dan sistem berbasis database, seperti Hampersly dan sistem pencatatan surat, serta mendesain poster dan menulis novel. Saya terbiasa belajar hal baru, berbicara di depan umum, dan bekerja dengan rapi.</p>
+        </div>
+        <dl class="facts">
+          <div><dt>Nama</dt><dd>Siti Safriani (Safria)</dd></div>
+          <div><dt>Tempat, tanggal lahir</dt><dd>Gunung Rotan, 31 Maret 2005</dd></div>
+          <div><dt>Domisili</dt><dd>Aceh Selatan</dd></div>
+          <div><dt>Minat</dt><dd>Web development, desain, menulis novel</dd></div>
+          <div><dt>Email</dt><dd>sitisafriani04@gmail.com</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ===== 3. EDUCATION (timeline) ===== -->
+    <section id="education" class="section alt">
+      <h2>Education</h2>
+      <ol class="timeline">
+        <li><time>2023 – sekarang</time><h3>S1 Teknologi Informasi</h3><p>Universitas Teuku Umar. IPK: 3,00</p></li>
+        <li><time>Lulus 2021</time><h3>SMA Islam Terpadu Darul Amilin</h3><p>Jurusan IPA.</p></li>
+        <li><time>Lulus 2018</time><h3>SMP Negeri 3 Labuhanhaji Timur</h3><p>Sekolah menengah pertama.</p></li>
+      </ol>
+    </section>
+
+    <!-- ===== 4. SKILLS (bar animasi) ===== -->
+    <section id="skills" class="section">
+      <h2>Skills</h2>
+      <div class="skills">
+        <div class="skill" data-level="75"><div class="skill-top"><span>Pemrograman web (HTML, CSS, PHP)</span><b>75%</b></div><div class="bar"><i></i></div></div>
+        <div class="skill" data-level="70"><div class="skill-top"><span>Database (MySQL)</span><b>70%</b></div><div class="bar"><i></i></div></div>
+        <div class="skill" data-level="80"><div class="skill-top"><span>Mendesain</span><b>80%</b></div><div class="bar"><i></i></div></div>
+        <div class="skill" data-level="95"><div class="skill-top"><span>Mengaji (tartil Al-Qur'an)</span><b>95%</b></div><div class="bar"><i></i></div></div>
+        <div class="skill" data-level="85"><div class="skill-top"><span>Berpidato</span><b>85%</b></div><div class="bar"><i></i></div></div>
+        <div class="skill" data-level="75"><div class="skill-top"><span>Menulis novel</span><b>75%</b></div><div class="bar"><i></i></div></div>
+      </div>
+    </section>
+
+    <!-- ===== 5. EXPERIENCE & ACHIEVEMENT (tab) ===== -->
+    <section id="experience" class="section alt">
+      <h2>Experience &amp; Achievement</h2>
+      <div class="tabs" role="tablist">
+        <button class="tab active" data-tab="exp" role="tab">Experience</button>
+        <button class="tab" data-tab="ach" role="tab">Achievement</button>
+      </div>
+      <div class="panel active" id="exp">
+        <article class="item"><h3>Guru TPA (Wali Kelas)</h3><time>2022 – 2023</time><p>Mengajar dan membimbing santri sebagai wali kelas di Pesantren Darul Amilin.</p></article>
+      </div>
+      <div class="panel" id="ach">
+        <article class="item"><h3>Juara 2 Pidato</h3><p>Prestasi di bidang public speaking.</p></article>
+        <article class="item"><h3>Juara 2 Tartil Al-Qur'an</h3><p>Prestasi di bidang membaca Al-Qur'an.</p></article>
+        <article class="item"><h3>Juara 3 Olimpiade IPA</h3><p>Prestasi di bidang akademik.</p></article>
+        <article class="item"><h3>Peringkat 1 dari SD kelas 2 sampai SMA</h3><p>Konsisten meraih peringkat pertama selama sekolah.</p></article>
+      </div>
+    </section>
+
+    <!-- ===== 6. PORTFOLIO (filter + modal) ===== -->
+    <section id="portfolio" class="section">
+      <h2>Portfolio</h2>
+      <div class="filters">
+        <button class="filter active" data-f="all">Semua</button>
+        <button class="filter" data-f="design">Desain</button>
+        <button class="filter" data-f="writing">Tulisan</button>
+        <button class="filter" data-f="web">Web</button>
+      </div>
+      <div class="cards">
+        <article class="card" data-cat="design" data-title="Poster Skrining Mata" data-desc="Poster bertema skrining mata yang saya buat sebagai karya desain grafis." data-tech="Desain grafis (poster)">
+          <div class="thumb t3">Desain</div><h3>Poster Skrining Mata</h3><p>Desain grafis</p><button class="link">Lihat detail</button>
+        </article>
+        <article class="card" data-cat="design" data-title="Poster Bumi" data-desc="Poster bertema bumi yang saya buat sebagai karya desain grafis." data-tech="Desain grafis (poster)">
+          <div class="thumb t3">Desain</div><h3>Poster Bumi</h3><p>Desain grafis</p><button class="link">Lihat detail</button>
+        </article>
+        <article class="card" data-cat="writing" data-title="Peluk Aku Sekali Lagi, Ayah" data-desc="Novel karya saya berjudul Peluk Aku Sekali Lagi, Ayah." data-tech="Novel (menulis kreatif)">
+          <div class="thumb t2">Novel</div><h3>Peluk Aku Sekali Lagi, Ayah</h3><p>Novel</p><button class="link">Lihat detail</button>
+        </article>
+        <article class="card" data-cat="writing" data-title="Penyesalan yang Terlambat" data-desc="Novel karya saya berjudul Penyesalan yang Terlambat." data-tech="Novel (menulis kreatif)">
+          <div class="thumb t2">Novel</div><h3>Penyesalan yang Terlambat</h3><p>Novel</p><button class="link">Lihat detail</button>
+        </article>
+        <article class="card" data-cat="web" data-title="Website Hampersly" data-desc="Website untuk memesan berbagai macam hampers. Pengguna dapat memilih tema hampers yang diinginkan dan membayar secara online." data-tech="HTML, PHP, MySQL">
+          <div class="thumb t1">Web</div><h3>Website Hampersly</h3><p>HTML, PHP, MySQL</p><button class="link">Lihat detail</button>
+        </article>
+        <article class="card" data-cat="web" data-title="Website Surat Masuk dan Keluar" data-desc="Website untuk mencatat dan mengelola surat masuk dan surat keluar. Data surat disimpan di database." data-tech="PHP dan database">
+          <div class="thumb t1">Web</div><h3>Website Surat Masuk dan Keluar</h3><p>PHP dan database</p><button class="link">Lihat detail</button>
+        </article>
+        <article class="card" data-cat="web" data-title="My Digital CV" data-desc="Website CV pribadi interaktif yang sedang Anda lihat ini, dibuat untuk UAS Aplikasi Berbasis Web." data-tech="HTML, CSS, JavaScript">
+          <div class="thumb t1">Web</div><h3>My Digital CV</h3><p>HTML, CSS, JavaScript</p><button class="link">Lihat detail</button>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== 7. CONTACT ME (validasi form) ===== -->
+    <section id="contact" class="section alt">
+      <h2>Contact Me</h2>
+      <div class="contact-grid">
+        <ul class="contact-list">
+          <li>Email: <a href="mailto:sitisafriani04@gmail.com">sitisafriani04@gmail.com</a></li>
+          <li>WhatsApp: <a href="https://wa.me/6285143178823" target="_blank" rel="noopener">0851-4317-8823</a></li>
+          <li>Instagram: <a href="https://instagram.com/safryaaa____" target="_blank" rel="noopener">@safryaaa____</a></li>
+        </ul>
+        <form id="form" novalidate>
+          <label>Nama<input type="text" id="fName" placeholder="Nama Anda"></label>
+          <small class="err" id="eName"></small>
+          <label>Email<input type="email" id="fEmail" placeholder="nama@email.com"></label>
+          <small class="err" id="eEmail"></small>
+          <label>Pesan<textarea id="fMsg" rows="4" placeholder="Tulis pesan Anda"></textarea></label>
+          <small class="err" id="eMsg"></small>
+          <button type="submit" class="btn primary">Kirim pesan</button>
+          <p id="formOk" class="ok" hidden>Pesan terkirim. Terima kasih!</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">© <span id="year"></span> Siti Safriani. Dibuat untuk UAS Aplikasi Berbasis Web, Universitas Teuku Umar.</footer>
+
+  <!-- Modal detail proyek -->
+  <div class="modal" id="modal" hidden>
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+      <button class="icon-btn close" id="mClose" aria-label="Tutup">✕</button>
+      <h3 id="mTitle"></h3><p id="mDesc"></p><p><b>Bidang:</b> <span id="mTech"></span></p>
+    </div>
+  </div>
+
+  <button id="toTop" class="to-top" aria-label="Kembali ke atas" hidden>↑</button>
+  <script src="script.js"></script>
+</body>
+</html>
